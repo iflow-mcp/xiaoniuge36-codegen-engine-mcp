@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /**
  * AI CodeGen Engine - MCP 服务器（模块化版本）
  */
